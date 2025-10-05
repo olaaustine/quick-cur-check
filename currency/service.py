@@ -7,7 +7,7 @@ from decimal import Decimal, ROUND_HALF_UP
 
 def get_currency_rates(old_cur: str, new_cur: str) -> Decimal | None:
     # This function would be used to fetch currency rates using openai
-    client = OpenAI(api_key="******")
+    client = OpenAI(api_key="settings.OPENAI_API_KEY")
 
     response = client.chat.completions.create(
         model="gpt-3.5-turbo",
